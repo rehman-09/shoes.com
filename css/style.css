@@ -1,0 +1,40 @@
+
+.container{
+ 
+    border-radius: 9px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top:150px;
+    color: black;
+    
+}
+body{
+    background-color: black;
+  background: radial-gradient(circle, #c7bdbd 0%, #252627 100%);
+
+
+}
+p{
+    color: rgb(0, 0, 0);
+}
+input{
+    border: 2px solid gold;
+    color: azure;
+    font-weight: 300;
+}
+label{
+font-size: x-large;
+
+}
+h2{
+    margin-right: 40px;
+    font-size: 50px;
+    margin-top: 30px;
+}
+.btn1{
+    transition: 0.3s ease;
+}
+.btn1:hover{
+    transform: scale(1.1);
+}
